@@ -10,6 +10,11 @@ export const metadata: Metadata = {
 
 const TIMELINE = [
   {
+    date: "30 Nov 2026 · Confirmed",
+    title: "Title Update 930.087.001 (1.003) released",
+    text: "Rockstar's second patch with notes: 117 fix entries counted by outlets, led by mission blockers across all chapters, crashes, stuck weather, the Xbox resume framerate bug and 17 graphics fixes. No new content, no PC version.",
+  },
+  {
     date: "23 Nov 2026 · Confirmed",
     title: "Patch 01.002.002 released",
     text: "Fixes crashes, autosave, phone calls, the wanted level, the gym deadlift bar and partners not handing over bags. About 603 MB on PS5, about 1.6 GB on Xbox. No new content.",
@@ -32,20 +37,21 @@ const TIMELINE = [
 ];
 
 export default function Page() {
-  const articles = getAllArticles().filter((a) => ["gta-6-reviews-metacritic-performance-bugs","gta-6-sales-preorders-launch-numbers"].includes(a.slug));
+  const articles = getAllArticles().filter((a) => ["gta-6-update-1-003-patch-notes","gta-6-reviews-metacritic-performance-bugs","gta-6-sales-preorders-launch-numbers"].includes(a.slug));
   const faqs = articles.find((a) => a.slug === "gta-6-reviews-metacritic-performance-bugs")?.faqs ?? [];
   return (
     <HubLayout
       title="News"
-      intro="GTA 6 launched on 19 November 2026 on PS5 and Xbox Series X|S. The biggest news since launch is patch 01.002.002 (23 November 2026), Rockstar's first patch with notes. We only publish news we can date and source — estimates are labelled as estimates, rumours as rumours."
+      intro="GTA 6 launched on 19 November 2026 on PS5 and Xbox Series X|S. The biggest news since launch is Title Update 930.087.001 (1.003) on 30 November 2026, Rockstar's second patch with notes, fixing mission blockers, crashes and graphics bugs across 117 counted entries. We only publish news we can date and source — estimates are labelled as estimates, rumours as rumours."
       articles={articles}
       facts={[
-        "Latest patch 01.002.002",
-        "Patch date 23 Nov 2026",
+        "Latest patch 1.003",
+        "Patch date 30 Nov 2026",
         "Launch 19 Nov 2026",
-        "Last updated 26 Nov 2026",
+        "Last updated 1 Dec 2026",
       ]}
       startHere={[
+        { href: "/news/gta-6-update-1-003-patch-notes", title: "Update 1.003: all 117 fixes", desc: "What Rockstar fixed, what it did not, and what to do if you are still stuck." },
         { href: "/news/gta-6-reviews-metacritic-performance-bugs", title: "Reviews: 99 Metacritic", desc: "Scores, performance and the launch bugs, player-reported." },
         { href: "/rumours/gta-6-pc-release-date", title: "PC release date", desc: "What is confirmed and what is only rumour." },
       ]}
