@@ -37,6 +37,7 @@ export const ARTICLE_ROUTES: Record<string, string> = {
   "gta-6-online-what-we-know": "/rumours/gta-6-online-what-we-know",
   "gta-6-leaks-rumours-real-fake": "/rumours/gta-6-leaks-rumours-real-fake",
   "gta-6-sales-preorders-launch-numbers": "/news/gta-6-sales-preorders-launch-numbers",
+  "gta-6-update-1-003-patch-notes": "/news/gta-6-update-1-003-patch-notes",
 };
 
 export function articleUrl(slug: string): string {
